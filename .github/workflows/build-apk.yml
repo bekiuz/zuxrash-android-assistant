@@ -46,7 +46,7 @@ jobs:
           if [ -f app/build.gradle.kts ]; then
             echo "Using Android project already in repository root."
           else
-            cat zuxrash-source-part-*.txt | tr -d '\\r\\n' | base64 --decode > /tmp/zuxrash-android-assistant-source.zip
+            cat zuxrash-source-part-*.txt | tr -d '\r\n' | base64 --decode > /tmp/zuxrash-android-assistant-source.zip
             unzip -tq /tmp/zuxrash-android-assistant-source.zip
             mkdir -p imported-source
             unzip -q /tmp/zuxrash-android-assistant-source.zip -d imported-source
