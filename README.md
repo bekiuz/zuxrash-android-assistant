@@ -14,7 +14,7 @@ Qora interfeys, neon binafsha/pushti aksentlar va o‘zbekcha buyruqlar bilan An
 
 ## Ovoz va maxfiylik
 
-“Hey Zuxrash” fon rejimi foydalanuvchi Sozlamalardan yoqqandagina mikrofonni faol tutadi. Android’ning doimiy foreground bildirishnomasida tinglash holati ko‘rsatiladi va “To‘xtatish” tugmasi bor. Bu hozircha Android SpeechRecognizer xizmatini qayta ishga tushirib turadigan prototip; oflayn wake-word modeli emas, shuning uchun qurilmadagi nutqni tanish xizmati va internet talab qilinishi mumkin. Fon tinglashni ishlatmasangiz, sozlamadan o‘chirib qo‘ying.
+“Hey Zuxrash” fon rejimi foydalanuvchi Sozlamalardan yoqqandagina mikrofonni faol tutadi. Android’ning doimiy foreground bildirishnomasida tinglash holati ko‘rsatiladi va “To‘xtatish” tugmasi bor. Bu prototip Vosk asosidagi o‘zbekcha nutq modelidan foydalanadi: model birinchi marta internet orqali yuklanadi, keyingi tinglashlar telefonda lokal bajariladi. Model yuklanmaguncha internet talab qilinadi. Fon tinglashni ishlatmasangiz, sozlamadan o‘chirib qo‘ying.
 
 Chat xabarlari AI javobi uchun sozlangan Cloudflare Worker endpointiga yuboriladi. Mahalliy buyruqlar (masalan, vaqt/batareya) telefonda bajariladi. Mahalliy chat tarixi ushbu qurilmadagi ilova xotirasida saqlanadi. Maxfiy parol yoki API kalitlarini chatga yozmang.
 
